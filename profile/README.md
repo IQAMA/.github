@@ -1,6 +1,8 @@
 # IQAMA (Alfa)
 
-[English](https://iqama.github.io/) · [العربية](https://iqama.github.io/#ar) · [IQAMA project website](https://iqama.io/)
+[<img src="https://avatars.githubusercontent.com/u/372669838?s=200&v=4" width="72" alt="IQAMA (Alfa)">](https://iqama.io/)
+
+[Website](https://iqama.io/) · [English](https://iqama.github.io/) · [العربية](https://iqama.github.io/ar/) · [GitHub](https://github.com/IQAMA) · [DEV](https://dev.to/iqama) · [Bluesky](https://bsky.app/profile/iqama.io)
 
 IQAMA (Alfa) is a research project by VISXA, Inc. We’re exploring how AI could help people prepare residence applications in Egypt in English and Arabic.
 
@@ -51,4 +53,3 @@ Our proposed review process starts with the issuing authority, the original text
 
 AI could explain wording and highlight missing details. Applicants should confirm their own facts. Only the relevant authority can decide an application. Please use fictional examples in public discussions.
 
-[Research updates on DEV](https://dev.to/iqama)
