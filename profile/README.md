@@ -28,3 +28,27 @@ These are research questions. IQAMA does not accept applications, review documen
 Please keep passports, ID numbers and personal documents off GitHub.
 
 For UK visitor visa preparation, visit [VISXA](https://visxa.com/en).
+
+## Frequently asked questions
+
+### What is IQAMA and who is building it?
+
+IQAMA (Alfa) is a VISXA, Inc. research project studying how AI could help people prepare residence applications in Egypt. The project focuses on English and Arabic.
+
+### Can I apply through IQAMA today?
+
+No. There is no application or document upload service. For current requirements, check with the Egyptian authority responsible for your application.
+
+### How would a bilingual checklist work?
+
+Imagine a form asking for your current address. Both versions of the checklist should distinguish where you live now from a permanent address. If the form is unclear, the tool should flag the question for confirmation.
+
+### How would IQAMA check its sources?
+
+Our proposed review process starts with the issuing authority, the original text and the date checked. Reviewers would compare both languages against that source and flag conflicting or outdated instructions.
+
+### What should AI leave to people?
+
+AI could explain wording and highlight missing details. Applicants should confirm their own facts. Only the relevant authority can decide an application. Please use fictional examples in public discussions.
+
+[Research updates on DEV](https://dev.to/iqama)
