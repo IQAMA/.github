@@ -1,0 +1,30 @@
+# IQAMA (Alfa)
+
+[English](https://iqama.github.io/) · [العربية](https://iqama.github.io/#ar) · [IQAMA project website](https://iqama.io/)
+
+IQAMA (Alfa) is a research project by VISXA, Inc. We’re exploring how AI could help people prepare residence applications in Egypt in English and Arabic.
+
+## What we’re exploring
+
+- Understanding instructions. Can we explain an official instruction in everyday language and keep the original wording and source easy to check?
+- Organizing documents. Could a checklist show what someone has prepared, what is missing and what still needs confirmation?
+- Working across languages. How can the English and Arabic versions preserve the same meaning when a term has several translations?
+
+## An example research question
+
+If a form asks for a current address, can a tool explain the field, flag an incomplete entry and show where to check the instructions without guessing the answer?
+
+## How we would evaluate an answer
+
+- Can a reader trace the explanation to the original instruction?
+- Does the wording distinguish a requirement from an example?
+- Does the answer flag missing information instead of inventing details?
+- Would an Arabic reader and an English reader understand the same next step?
+
+## Where the project stands
+
+These are research questions. IQAMA does not accept applications, review documents or determine eligibility. It is independent of government and does not provide legal advice.
+
+Please keep passports, ID numbers and personal documents off GitHub.
+
+For UK visitor visa preparation, visit [VISXA](https://visxa.com/en).
